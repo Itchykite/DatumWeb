@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="pl">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Datum - Login</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div id="root">
+      <form id="login-form" class="login-form">
+        <h2>Logowanie do Bazy</h2>
+        <label>Host<input id="host" value="192.168.1.55" required /></label>
+        <label
+          >Port<input id="port" type="number" value="3306" required
+        /></label>
+        <label>Użytkownik<input id="user" value="root" required /></label>
+        <label>Hasło<input id="password" type="password" /></label>
+        <label
+          >Nazwa Bazy<input id="dbName" value="baza_emix" required
+        /></label>
+        <button type="submit">Połącz</button>
+        <p id="error" class="error-message"></p>
+      </form>
+    </div>
+    <script src="/login.js"></script>
+  </body>
+</html>

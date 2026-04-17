@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="pl">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Datum</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="database-manager">
+      <aside class="sidebar">
+        <div class="sidebar-operations">
+          <h3>Operacje baza</h3>
+          <ul>
+            <li><a id="create-table" href="#">Utwórz tabelę</a></li>
+            <li><a id="update-table" href="#">Aktualizuj tabelę</a></li>
+            <li><a id="delete-table" href="#">Usuń tabelę</a></li>
+          </ul>
+        </div>
+        <div class="sidebar-operations">
+          <h3>Operacje tabele</h3>
+          <ul>
+            <li><a id="add-record" href="#">Dodaj rekord</a></li>
+            <li><a id="update-record" href="#">Aktualizuj rekord</a></li>
+            <li><a id="delete-record" href="#">Usuń rekord</a></li>
+          </ul>
+        </div>
+        <div class="sidebar-tables">
+          <h3>Tabele</h3>
+          <ul id="tables-list"></ul>
+        </div>
+        <div class="sidebar-footer">
+          <a id="logout" href="#">Wyloguj</a>
+        </div>
+      </aside>
+      <main class="main-content">
+        <header class="main-header">
+          <div>
+            <h1 id="table-title">Wybierz tabelę z listy</h1>
+            <p id="record-count" class="record-count"></p>
+          </div>
+          <div class="action-buttons">
+            <button id="refresh" class="btn">Odśwież listę tabel</button>
+          </div>
+        </header>
+
+        <div class="table-tools">
+          <input
+            id="search"
+            type="text"
+            class="search-input"
+            placeholder="Szukaj w tabeli..."
+          />
+        </div>
+
+        <div class="table-container">
+          <p id="status"></p>
+          <p id="error" class="error-message" style="display: none"></p>
+          <table id="data-table" class="data-table"></table>
+          <p id="empty-state" class="empty-state"></p>
+        </div>
+      </main>
+    </div>
+
+    <div id="modal-root"></div>
+    <div id="notification-root"></div>
+
+    <script src="/app.js"></script>
+  </body>
+</html>
