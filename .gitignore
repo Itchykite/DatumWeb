@@ -1,2 +1,6 @@
-/.env
-/vendor/
+node_modules/
+.env
+*.log
+*.swp
+*.swo
+.DS_Store
